@@ -3,7 +3,7 @@
     "name": "asmr.one",
     "url": "https://asmr.one/works",
     "api": "https://api.asmr-200.com/api/works?order=release&sort=desc",
-    "fetchedAt": "2026-12-19T01:23:21.954Z",
+    "fetchedAt": "2026-12-20T05:13:18.975Z",
     "mode": "live",
     "transport": "furina-relay",
     "note": "通过 furina-relay 只读中继抓取 asmr.one 作品，并按原站标签分类；完整音轨通过官方接口播放。"
@@ -6499,12 +6499,12 @@
         "柚木つばめ"
       ],
       "tags": [
-        "被NTR(苦主视角)",
         "癖好/性趣",
         "淫语",
         "男性受",
         "丰满",
-        "处女"
+        "处女",
+        "无逆转"
       ],
       "moods": [
         "night"
@@ -6523,7 +6523,7 @@
         "glyph": "海"
       },
       "ageRating": "ADULT",
-      "description": "来自 フェティシズムワァークス 的声音作品，收录 被NTR(苦主视角)、癖好/性趣。原作品共 97 分钟，右侧可在 asmr.one 查看完整内容。"
+      "description": "来自 フェティシズムワァークス 的声音作品，收录 癖好/性趣、淫语。原作品共 97 分钟，右侧可在 asmr.one 查看完整内容。"
     },
     {
       "id": "RJ01701278",
@@ -17608,14 +17608,14 @@
       "count": 48
     },
     {
-      "id": "被NTR(苦主视角)",
-      "label": "被NTR(苦主视角)",
-      "count": 40
-    },
-    {
       "id": "治愈",
       "label": "治愈",
       "count": 40
+    },
+    {
+      "id": "被NTR(苦主视角)",
+      "label": "被NTR(苦主视角)",
+      "count": 39
     },
     {
       "id": "逆强奸/女上男",
