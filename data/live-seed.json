@@ -3,7 +3,7 @@
     "name": "asmr.one",
     "url": "https://asmr.one/works",
     "api": "https://api.asmr-200.com/api/works?order=release&sort=desc",
-    "fetchedAt": "2026-12-20T05:13:18.975Z",
+    "fetchedAt": "2026-12-21T05:49:47.789Z",
     "mode": "live",
     "transport": "furina-relay",
     "note": "通过 furina-relay 只读中继抓取 asmr.one 作品，并按原站标签分类；完整音轨通过官方接口播放。"
@@ -223,12 +223,12 @@
         "涼貴涼"
       ],
       "tags": [
-        "连续高潮",
-        "强制/硬上",
-        "巨乳/爆乳",
-        "色诱",
+        "ASMR",
         "双声道立体声/人头麦",
-        "ASMR"
+        "连续高潮",
+        "女忍者",
+        "色诱",
+        "沉迷快乐/快乐堕落"
       ],
       "moods": [
         "night"
@@ -247,7 +247,7 @@
         "glyph": "道"
       },
       "ageRating": "ADULT",
-      "description": "来自 守铳骑士法科·约尔瑟夫 的声音作品，收录 连续高潮、强制/硬上。原作品共 75 分钟，右侧可在 asmr.one 查看完整内容。"
+      "description": "来自 守铳骑士法科·约尔瑟夫 的声音作品，收录 ASMR、双声道立体声/人头麦。原作品共 75 分钟，右侧可在 asmr.one 查看完整内容。"
     },
     {
       "id": "RJ01618650",
@@ -17563,14 +17563,14 @@
       "count": 109
     },
     {
-      "id": "巨乳/爆乳",
-      "label": "巨乳/爆乳",
-      "count": 105
-    },
-    {
       "id": "男性受",
       "label": "男性受",
       "count": 105
+    },
+    {
+      "id": "巨乳/爆乳",
+      "label": "巨乳/爆乳",
+      "count": 104
     },
     {
       "id": "ASMR",
