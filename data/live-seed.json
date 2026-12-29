@@ -3,7 +3,7 @@
     "name": "asmr.one",
     "url": "https://asmr.one/works",
     "api": "https://api.asmr-200.com/api/works?order=release&sort=desc",
-    "fetchedAt": "2026-12-28T06:50:54.934Z",
+    "fetchedAt": "2026-12-29T03:01:43.599Z",
     "mode": "live",
     "transport": "furina-relay",
     "note": "通过 furina-relay 只读中继抓取 asmr.one 作品，并按原站标签分类；完整音轨通过官方接口播放。"
@@ -6222,12 +6222,12 @@
         "兎月りりむ。"
       ],
       "tags": [
-        "ASMR",
-        "魔法少女",
-        "萝莉",
         "巫女",
+        "催眠",
         "肛交",
-        "哦吼淫叫"
+        "萝莉",
+        "魔法少女",
+        "ASMR"
       ],
       "moods": [
         "night"
@@ -6246,7 +6246,7 @@
         "glyph": "道"
       },
       "ageRating": "ADULT",
-      "description": "来自 ebiumaru 的声音作品，收录 ASMR、魔法少女。原作品共 231 分钟，右侧可在 asmr.one 查看完整内容。"
+      "description": "来自 ebiumaru 的声音作品，收录 巫女、催眠。原作品共 231 分钟，右侧可在 asmr.one 查看完整内容。"
     },
     {
       "id": "RJ01641420",
@@ -6322,11 +6322,11 @@
         "月待にゃも"
       ],
       "tags": [
-        "ASMR",
-        "癖好/性趣",
-        "学生",
         "学校/学园",
-        "自慰辅助",
+        "癖好/性趣",
+        "巨乳/爆乳",
+        "学生",
+        "ASMR",
         "舔耳"
       ],
       "moods": [
@@ -6346,7 +6346,7 @@
         "glyph": "頁"
       },
       "ageRating": "ADULT",
-      "description": "来自 Spinach 的声音作品，收录 ASMR、癖好/性趣。原作品共 87 分钟，右侧可在 asmr.one 查看完整内容。"
+      "description": "来自 Spinach 的声音作品，收录 学校/学园、癖好/性趣。原作品共 87 分钟，右侧可在 asmr.one 查看完整内容。"
     },
     {
       "id": "RJ01711059",
@@ -17565,14 +17565,14 @@
       "count": 109
     },
     {
-      "id": "男性受",
-      "label": "男性受",
+      "id": "巨乳/爆乳",
+      "label": "巨乳/爆乳",
       "count": 105
     },
     {
-      "id": "巨乳/爆乳",
-      "label": "巨乳/爆乳",
-      "count": 104
+      "id": "男性受",
+      "label": "男性受",
+      "count": 105
     },
     {
       "id": "ASMR",
